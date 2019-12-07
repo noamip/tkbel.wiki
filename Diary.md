@@ -4,15 +4,18 @@ first meeting with tkbel boss.
 learning react native from online udemy course.
 
  ### 08-0.3.09.2019
-develop feature speaker & participants profile & favorites.
+development of feature: speaker & participants profile & favorites.
 
- ### meeting with tkbel cto every thursday.
+ ### weekly meeting with tkbel cto every thursday.
 
  ### during 10.2019 -(october)
 developing play conference feature, participant list & slides.
 
- ### during 11.2019- 
-tests, download audio, fixing bugs.
+### 12.11,19
+UI tests.
+
+ ### during 11.2019- (november)
+audio tests, download audio feature, fixing bugs.
 
 
 
