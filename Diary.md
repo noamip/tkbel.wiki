@@ -17,6 +17,8 @@ UI tests.
  ### during 11.2019- (november)
 audio tests, download audio feature, fixing bugs.
 
+### 01-08.12.2019
+fixing more bugs, checking, refactoring conference audio playing.
 
 
 
