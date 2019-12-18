@@ -20,5 +20,14 @@ audio tests, download audio feature, fixing bugs.
 ### 01-08.12.2019
 fixing more bugs, checking, refactoring conference audio playing.
 
+### 8-11.12.2019
+access code.
+
+### 12.12.19
+meetings with designer and QA tester.
+
+### 15-18.12.19
+ fixing bugs according to QA report, refactoring the code.
+
 
 
