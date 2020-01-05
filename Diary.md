@@ -29,5 +29,7 @@ meetings with designer and QA tester.
 ### 15-18.12.19
  fixing bugs according to QA report, refactoring the code.
 
+### up to 05.01.20
+start working on english app, finish acees code, intense testing and bug fixing.
 
 
