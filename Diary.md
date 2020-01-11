@@ -32,4 +32,10 @@ meetings with designer and QA tester.
 ### up to 05.01.20
 start working on english app, finish acees code, intense testing and bug fixing.
 
+### 06.01.20
+finish english app. tests.
+
+## 0.7-0.9.1.20
+work on redesugnung favorites into history tab, and favorites filter in home tab.
+
 
