@@ -36,6 +36,6 @@ start working on english app, finish acees code, intense testing and bug fixing.
 finish english app. tests.
 
 ## 0.7-0.9.1.20
-work on redesugnung favorites into history tab, and favorites filter in home tab.
+work on redesigning favorites into history tab, and favorites filter in home tab.
 
 
