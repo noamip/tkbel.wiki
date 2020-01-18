@@ -35,16 +35,16 @@ start working on english app, finish acees code, intense testing and bug fixing.
 ### 06.01.20
 finish english app. tests.
 
-### user's request:
+## user's request:
 refactor favorites tab, to historic tab- to view all conferences the user participated at, and a favorites filter on conferences list.
 
-## 0.7-0.9.1.20
+### 0.7-0.9.1.20
 work on redesigning favorites into history tab, and favorites filter in home tab.
 
-##  12-14.01.20
+###  12-14.01.20
 complete redesign favorites task.
 
-## 15-16.01.20
+### 15-16.01.20
 start working on audio player within the app.
 
 
