@@ -6,3 +6,4 @@ By connecting to the TKBEL application, a participant will be able to hear direc
 he will also be able to view upcoming conferences, and mark ones he is interested in and more...
 after participaing he can listen to it's recording again and view contents uploaded.
 
+[Project diary ](https://github.com/noamip/tkbel/wiki/Diary)
