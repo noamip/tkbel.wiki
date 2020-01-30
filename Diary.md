@@ -47,4 +47,15 @@ complete redesign favorites task.
 ### 15-16.01.20
 start working on audio player within the app.
 
+### until 26.01
+work on refactoring, cleanup of conf rooms in server.
+writing alpha report.
+
+### 26.01
+give in alpha report.
+
+### 27-30.01
+audio player in app.
+
+
 
