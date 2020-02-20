@@ -57,7 +57,7 @@ give in alpha report.
 ### 27-30.01
 audio player in app.
 
-### up to feb-19
+### up to 19.02
 audio player in ios, fixing audio in background bugs, fixing prod bugs
 
 
