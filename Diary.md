@@ -58,7 +58,13 @@ give in alpha report.
 audio player in app.
 
 ### up to 19.02
-audio player in ios, fixing audio in background bugs, fixing prod bugs
+audio player in ios, fixing audio in background bugs, fixing prod bugs        // maxWidth: "85%"
+
+### up to 05.03
+uploading files and viewing them, fixing audio regressions.
+
+### up to 15.03
+work on library, fixing bugs
 
 
 
