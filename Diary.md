@@ -66,5 +66,8 @@ uploading files and viewing them, fixing audio regressions.
 ### up to 15.03
 work on library, fixing bugs
 
+### up to 26.03
+fixing bugs in audio player, fixing bugs in files, fixing audio quality, continue working on library.
+
 
 
