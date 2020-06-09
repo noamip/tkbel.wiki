@@ -69,5 +69,10 @@ work on library, fixing bugs
 ### up to 26.03
 fixing bugs in audio player, fixing bugs in files, fixing audio quality, continue working on library.
 
+### begining of april- project put on hold, due to financial complications (partially by corona).
+
+### 09.06
+started writing final project report.
+
 
 
