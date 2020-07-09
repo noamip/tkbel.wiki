@@ -75,5 +75,7 @@ project put on hold, due to financial complications (partially by corona).
 ### 09.06
 started writing final project report.
 
+### up tp 09.07
+writing final report.
 
 
